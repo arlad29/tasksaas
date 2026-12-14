@@ -32,7 +32,7 @@ init()
 PAGE = """
 <!doctype html><title>TaskSaaS</title>
 <body style="font-family:Arial;max-width:560px;margin:40px auto">
-<h1>TaskSaaS</h1>
+<h1>TaskSaaS v2</h1>
 {% if msg %}<p style="color:#b00">{{ msg }}</p>{% endif %}
 {% if user %}
   <p>Logged in as <b>{{ user }}</b> | Plan: <b>{{ plan|upper }}</b> | <a href="/logout">Logout</a></p>
